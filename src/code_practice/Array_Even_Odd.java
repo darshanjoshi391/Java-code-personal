@@ -1,0 +1,36 @@
+package code_practice;
+
+public class Array_Even_Odd {
+
+	public static void main(String[] args) 
+	{
+		int a []= {1,2,3,4,5};
+	
+		System.out.println("Even numbers .......");
+		for (int i=0; i<5; i++)
+		{
+			if (a[i]%2 == 0)
+			{
+				System.out.println(a[i]);
+			}
+			
+		}
+	System.out.println("Odd numbers .......");
+		for (int i=0; i<5;  i++)
+		{
+			if (a[i]%2 != 0)
+			{
+				System.out.println(a[i]);
+			}
+			
+		}
+	
+	
+	
+	
+	
+	
+	
+	}
+
+}

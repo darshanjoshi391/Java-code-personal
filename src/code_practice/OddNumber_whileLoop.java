@@ -1,0 +1,20 @@
+package code_practice;
+
+public class OddNumber_whileLoop {
+
+	public static void main(String[] args)
+	{
+	    int a =1;
+	    
+	    while (a<=10)
+	    {
+	    	if (a%2 == 1)
+	    	{
+	    		System.out.println(a);
+	    		a+=2;
+	    	}
+	    	
+	    }
+	}
+
+}
